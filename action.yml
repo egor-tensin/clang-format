@@ -23,7 +23,7 @@ runs:
     - uses: actions/checkout@v7
       with:
         repository: egor-tensin/cmake-common
-        ref: v8.0.2
+        ref: v8.0.3
         path: cmake
         persist-credentials: false
 
